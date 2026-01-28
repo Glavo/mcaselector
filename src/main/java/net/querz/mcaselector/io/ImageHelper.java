@@ -1,6 +1,5 @@
 package net.querz.mcaselector.io;
 
-import javafx.embed.swing.SwingFXUtils;
 import javafx.scene.image.*;
 import javafx.scene.image.Image;
 import net.querz.mcaselector.util.progress.Progress;

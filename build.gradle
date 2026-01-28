@@ -18,7 +18,7 @@ java {
 
 javafx {
 	version = "$java.sourceCompatibility"
-	modules = ['javafx.controls', 'javafx.swing']
+	modules = ['javafx.controls']
 }
 
 idea {
